@@ -1,0 +1,9 @@
+name="Swans"
+parsable_name="swans"
+desc="Two swans! (painted with Krita)"
+
+category="animals"
+
+variants=(
+[default]="swans.png"
+)
